@@ -1,0 +1,31 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="EditorBackSpace">
+      <i c="2" l="1774109339051" />
+    </e>
+    <e n="EditorPaste">
+      <i c="2" l="1774110520585" />
+    </e>
+    <e n="Github.Share">
+      <i c="1" l="1774109323557" />
+    </e>
+    <e n="RedesignedRunConfigurationSelector">
+      <i c="1" l="1774108764964" />
+    </e>
+    <e n="Run">
+      <i c="2" l="1774109076846" />
+    </e>
+    <e n="com.intellij.openapi.project.DumbAwareAction$SimpleDumbAwareAction">
+      <i c="1" l="1774109348386" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="22" l="1774111061617" />
+    </e>
+    <e n="com.intellij.toolWindow.ShowMoreToolWindowsAction">
+      <i c="1" l="1774109233879" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="4" l="1774110936150" />
+    </e>
+  </component>
+</application>
