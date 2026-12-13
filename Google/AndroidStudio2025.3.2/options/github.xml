@@ -1,7 +1,0 @@
-<application>
-  <component name="GithubAccounts">
-    <account name="penguinwho" id="dee01824-2df6-4c22-b674-79d66df62aac">
-      <server host="github.com" />
-    </account>
-  </component>
-</application>
